@@ -1,91 +1,105 @@
-<!DOCTYPE htm>
+
+<!DOCTYPE html>
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  
-  <meta name="theme-color" content="#090d18">
-  <meta name="description" content="MY WORKFLOW - Live Productivity Manager">
-  
-  <title>MY WORKFLOW | Productivity Manager</title>
-  
-  <link rel="stylesheet" href="style.css">
-  <link rel="manifest" href="manifest.json">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#090D18">
+    <title>MY WORKFLOW | Productivity Manager</title>
 </head>
-
 <body>
-  
-  <div class="app-container">
-    
-    <header class="top-header">
-      <div class="brand">
-        <h1>MY WORKFLOW</h1>
-        <p>LIVE PRODUCTIVITY MANAGER</p>
-      </div>
-      
-      <div class="system-status">
-        <span class="status-indicator"></span>
-        SYSTEM ONLINE
-      </div>
-    </header>
-    
-    <main class="dashboard">
-      
-      <section class="clock-panel">
-        <p class="section-label">CURRENT KENYA TIME</p>
-        <h2 id="live-clock">00:00:00</h2>
-        <p id="live-date">loading date...</p>
-      </section>
-      
-      <section class="session-panel">
-        <p class="section-label">CURRENT ACTIVITY</P>
-      
-      <h2 id="session-name">Calculating schedule...</h2>
-      
-      <p id="session-description">
-        Synchronizing with live time.
-      </p>
-      
-      <div class="countdown">
-        <p>TIME REMAINING</p>
-        <h2 id="countdown">00:00:00</h2>
-      </div>
-      </section>
-    
-    <section class="progress-panel">
-      <div class="progress-heading">
-        <h3>DAILY PROGRESS</h3>
-        <span id="progress-percent">0%</span>
-      </div>
-    
-      <div class="progress-track">
-        <span id="progress-bar"></div>
-      </div>
-      
-      <div class="progress-details">
-        <span id="completed-time">Oh Om completed</span>
-        <span>10h target</span>
-      </div>
-    </section>
-    
-    <section class="progress-panel">
-      <h3>DAILY TIMETABLE</h3>
-      
-      <div id="schedule-list">
-        Loading timetable...
-      </div>
-    </section>
-    
-    </main>
-  <footer>
-    <p>MY WORKFLOW © 2026</p>
-    <p>DISCIPLINE  • CONSISTENCY • EXCELLENCE</p>
-  </footer>
-  
-  </div>
 
-<script src="script.js"></scrip>
-  
-  </body>
-  </html>
-    
-      
+    <div class="app-container">
+
+        <header>
+            <div>
+                <h1>MY WORKFLOW</h1>
+                <p>LIVE PRODUCTIVITY MANAGER</p>
+            </div>
+
+            <div class="live-clock">
+                <p>KENYA LOCAL TIME</p>
+                <h2 id="live-clock">00:00:00</h2>
+                <p id="live-date">Loading date...</p>
+            </div>
+        </header>
+
+        <main>
+
+            <section class="welcome">
+                <h2>Your Daily Command Center</h2>
+                <p>Stay focused. Manage your time. Achieve your targets.</p>
+            </section>
+
+            <section class="dashboard-grid">
+
+                <div class="card current-card">
+                    <h2>Current Activity</h2>
+                    <h3 id="activity-name">Loading...</h3>
+                    <p id="activity-description">Checking your timetable...</p>
+                    <span id="activity-status">INITIALIZING</span>
+                </div>
+
+                <div class="card countdown-card">
+                    <h2>Next Transition</h2>
+                    <h3 id="next-activity">Loading...</h3>
+                    <div id="countdown">00:00:00</div>
+                    <p>Time remaining</p>
+                </div>
+
+                <div class="card progress-card">
+                    <h2>Daily Work Progress</h2>
+                    <div class="progress-number">
+                        <span id="progress-percent">0%</span>
+                        <span>10-hour target</span>
+                    </div>
+
+                    <div class="progress-track">
+                        <div id="progress-fill"></div>
+                    </div>
+
+                    <p id="progress-text">0h 0m completed out of 10h</p>
+                </div>
+
+                <div class="card alerts-card">
+                    <h2>Automatic Alerts</h2>
+                    <p>Receive alerts when your scheduled activities change.</p>
+                    <button id="enable-alerts">
+                        Enable Sound & Notifications
+                    </button>
+                    <p id="alert-status">Alerts are not enabled yet.</p>
+                </div>
+
+            </section>
+
+            <section class="schedule-section">
+                <h2>Daily Timetable</h2>
+                <p>Your fixed daily schedule – East Africa Time (EAT).</p>
+
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Activity</th>
+                                <th>Start</th>
+                                <th>End</th>
+                                <th>Duration</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="schedule-body">
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+        </main>
+
+        <footer>
+            © 2026 My Workflow • All rights reserved.
+        </footer>
+
+    </div>
+
+</body>
+</html>
